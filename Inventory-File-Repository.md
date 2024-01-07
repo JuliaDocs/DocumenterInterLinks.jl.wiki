@@ -17,6 +17,10 @@ links = InterLinks(
 )
 ```
 
+If you cannot edit this wiki but wish to contribute an inventory file, [open an issue](https://github.com/JuliaDocs/DocumenterInterLinks.jl/issues/new) with the project information and an attached inventory file.
+
+---
+
 | Project | Version | Root URL | Inventory File |
 |----------|----------|----------|----------|
 | [Documenter.jl](https://github.com/JuliaDocs/Documenter.jl) | v1.2.1 | https://documenter.juliadocs.org/stable/ | [Documenter.toml.zip](https://github.com/JuliaDocs/DocumenterInterLinks.jl/files/13852529/Documenter.toml.zip) |
