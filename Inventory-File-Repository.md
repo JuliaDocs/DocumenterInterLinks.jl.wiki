@@ -1,1 +1,24 @@
 This page collects inventory files for projects that do not (yet) provide an inventory.
+
+You should download the inventory file, unzip it, and add it to your `docs/src/inventories` folder.
+
+Use these e.g. with 
+
+```julia
+links = InterLinks(
+    "Documenter" => (
+        "https://documenter.juliadocs.org/stable/",
+        joinpath(@__DIR__, "src", "inventories", "Documenter.toml")
+    ),
+    "Julia" => (
+        "https://docs.julialang.org/en/v1/",
+        joinpath(@__DIR__, "src", "inventories", "Julia.toml")
+    ),
+)
+```
+
+| Project | Version | Root URL | Inventory File |
+|----------|----------|----------|----------|
+| [Documenter.jl](https://github.com/JuliaDocs/Documenter.jl) | v1.2.1 | https://documenter.juliadocs.org/stable/ | [Documenter.toml.zip](https://github.com/JuliaDocs/DocumenterInterLinks.jl/files/13852529/Documenter.toml.zip) |
+| [Julia](https://github.com/JuliaLang/julia) | v1.10| https://docs.julialang.org/en/v1/ | [Julia.toml.zip](https://github.com/JuliaDocs/DocumenterInterLinks.jl/files/13852527/Julia.toml.zip) |
+| [TimerOutputs.jl](https://github.com/KristofferC/TimerOutputs.jl) | v0.5.23 | https://github.com/KristofferC/TimerOutputs.jl | [TimerOutputs.toml.zip](https://github.com/JuliaDocs/DocumenterInterLinks.jl/files/13852520/TimerOutputs.toml.zip) |
