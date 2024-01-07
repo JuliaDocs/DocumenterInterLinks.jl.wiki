@@ -1,8 +1,8 @@
 This page collects inventory files for projects that do not (yet) provide an inventory.
 
-You should download the inventory file, unzip it, and add it to your `docs/src/inventories` folder.
+You should download the inventory file, unzip it (!), and add it to your `docs/src/inventories` folder.
 
-Use these e.g. with 
+[Use these](http://juliadocs.org/DocumenterInterLinks.jl/stable/#Usage), e.g., with 
 
 ```julia
 links = InterLinks(
@@ -16,6 +16,8 @@ links = InterLinks(
     ),
 )
 ```
+
+See the [`DocumenterInterLinks.jl` documentation](https://juliadocs.org/DocumenterInterLinks.jl/) for details.
 
 If you cannot edit this wiki but wish to contribute an inventory file, [open an issue](https://github.com/JuliaDocs/DocumenterInterLinks.jl/issues/new) with the project information and an attached inventory file.
 
