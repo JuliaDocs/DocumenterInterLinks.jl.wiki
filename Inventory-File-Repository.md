@@ -1,0 +1,1 @@
+This page collects inventory files for projects that do not (yet) provide an inventory.
